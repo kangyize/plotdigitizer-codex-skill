@@ -1,0 +1,4 @@
+interface:
+  display_name: "PlotDigitizer 自动取数"
+  short_description: "从二维图表图片提取数据到 xlsx，并生成 MATLAB 复刻绘图脚本。"
+  default_prompt: "$plotdigitizer 从这张二维 XY 图中提取数据，保存 xlsx，并生成可一键运行的 MATLAB 复刻图脚本。"
